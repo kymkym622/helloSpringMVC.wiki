@@ -1,0 +1,8 @@
+4-1 home
+4-2 classes
+4-3 semester
+4-4 type
+4-5 application
+4-6 inquiry
+
+success.jsp는 양이 너무 적어 생략했습니다.
