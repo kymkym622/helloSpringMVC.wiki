@@ -1,1 +1,1 @@
-단순한 입력만있는 MyClass는 생략했습니다.
+MyClass,ClassMapper,HomeController는 생략했습니다.
