@@ -1,1 +1,1 @@
-Welcome to the helloSpringMVC wiki!
+단순한 입력만있는 MyClass는 생략했습니다.
