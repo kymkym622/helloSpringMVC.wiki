@@ -62,12 +62,20 @@ model은 grades1~6까지이고 각각 2011 1학기~2016 2학기 까지의 수강
 		return "type";
 	}	
 	
+수강신청을 위한 application.jsp로 보내줍니다. 
+MyClass객체를 하나 만들어 그곳에 입력합니다.
+
+
 	@RequestMapping("/application")
 	public String Application(Model model){
 		model.addAttribute(new MyClass());
 		return "application";
 	}
 	
+학기별 상세정보를 보여주는 semester.jsp로 보내줍니다.
+year값을 하나 받는데 거기에 연도+학기의 정보가 들어있습니다.
+그 정보를 if문으로 해석해서 model을 만들어줍니다. 
+
 	@RequestMapping("/semester")
 	public String Semester(Model model,@RequestParam(value="year")int year){		
 		if(year==20111){
@@ -91,12 +99,18 @@ model은 grades1~6까지이고 각각 2011 1학기~2016 2학기 까지의 수강
 		return "semester";
 	}
 	
+mysql에 정보를 입력하는 부분입니다.
+성공하면 success로 가도록 하였습니다.
+
 	@RequestMapping("/docreate")
 	public String application_result(Model model,MyClass myClass){		
 		classService.insert(myClass);
 		return "success";
 	}
 	
+수강 정보를 조회하는 부분입니다.
+연도가 2017인 부분을 조회하여 넘겨줍니다. 
+
 	@RequestMapping("/inquiry")
 	public String inquiry(Model model){		
 		model.addAttribute("Schedules",classService.getSchedule());
