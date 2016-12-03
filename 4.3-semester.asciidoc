@@ -1,6 +1,8 @@
 classes의 year값을 이용해 해당 연도,학기에 맞는 강의 정보를 semester에 저장하고 그 값을 출력해줍니다.
 
 
+
+
 <%@ page language="java" contentType="text/html; charset=EUC-KR"
 
 	pageEncoding="EUC-KR"%>
