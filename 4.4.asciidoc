@@ -1,0 +1,71 @@
+
+수강신청을 하기위해 만들었습니다. 
+
+연도와 학기는 정해져 있기 때문에 만들지 않았고 다른 속성들을 입력받았습니다.
+
+
+
+
+
+<body>
+
+	<form method="get" action="${pageContext.request.contextPath}/docreate">
+
+		<table class="formtable">
+
+			<tr>
+
+				<td class="label">과목:</td>
+
+				<td class="control"><input name="title" type="text" />
+
+				</td>
+
+				
+			</tr>
+
+			<tr>
+
+				<td class="label">코드:</td>
+
+				<td class="control"><input name="code" type="text" />
+
+				</td>
+
+			</tr>
+
+			<tr>
+
+				<td class="label">학점:</td>
+
+				<td class="control"><input name="grades" type="text" />
+
+				</td>
+
+			</tr>
+
+			<tr>
+
+				<td class="label">구분:</td>
+
+				<td class="control"><input name="type" type="text" />
+
+				</td>
+
+			</tr>
+
+			<tr>
+
+				<td></td>
+
+				<td><input value="수강신청" type="submit" /></td>
+
+			</tr>
+
+		</table>
+
+	</form>
+
+</body>
+
+</html>
