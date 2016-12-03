@@ -1,0 +1,21 @@
+Schedules에는 year이 2017인 모든 강의목록이 들어있습니다.
+
+forEach를 이용하여 하나씩 출력하여 주었습니다.
+
+
+
+<body>
+
+	<c:forEach var="Schedule" items="${Schedules}">
+
+		<p>
+
+			<c:out value="${Schedule}">
+
+			</c:out>
+
+		</p>
+
+	</c:forEach>
+
+</body>
