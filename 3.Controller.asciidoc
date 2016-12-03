@@ -30,6 +30,8 @@ public class ClassController {
 	 
 학기별로 나누어 보여주기 위한 classes.jsp로 보내줍니다.
 model은 grades1~6까지이고 각각 2011 1학기~2016 2학기 까지의 수강 정보를 담고있습니다.
+
+
 	@RequestMapping("/classes")
 	public String showclasses(Model model){
 		List<MyClass> classes = classService.getcurrent() ;
@@ -44,6 +46,8 @@ model은 grades1~6까지이고 각각 2011 1학기~2016 2학기 까지의 수강
 
 구분별 학점 합을 보내는 type.jsp로 보내줍니다.
 각 type1~7은 해당 구분에 해당되는 학점 합을 전달하고 type8은 총 합을 전달합니다.
+
+
 	@RequestMapping("/type")
 	public String Gradesoftype(Model model){
 		List<MyClass> classes = classService.getcurrent() ;
